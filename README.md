@@ -48,3 +48,29 @@ Other classes could change the balance directly without making a deposit or with
 ## AI Tool Declaration
 
 I used one of the AI tools to help me understand the assignment requirements and explain the concepts and error messages i got when i wrote my codes.
+
+## Question 2: Inheritance (Transport Fares)
+
+### Class Hierarchy
+
+Vehicle
+├── Trotro
+├── Taxi
+├── IntercityBus
+└── VipBus
+
+Taxi.java:29: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+public String getRegistrationNumber() {
+^
+overridden method is final
+1 error
+### Explanation
+
+The getRegistrationNumber() method in Vehicle is declared as final. A final method cannot be overridden by a subclass. Therefore, Taxi cannot override this method.
+### Output
+
+Reg: GR-1111-24 | Capacity: 20 | Fare (20 km): GHS 40.00
+Reg: GR-1234-24 | Capacity: 15 | Route: Circle - Madina | Fare (20 km): GHS 19.00
+Reg: GW-4321-24 | Capacity: 4 | A/C: Yes | Fare (20 km): GHS 42.00
+Reg: GT-8821-24 | Capacity: 45 | Company: STC | Fare (20 km): GHS 45.00
+Reg: GE-9901-24 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: Yes | Fare (20 km): GHS 75.00
