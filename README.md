@@ -111,3 +111,27 @@ Compile-time polymorphism occurs through method overloading. The calculateBonus(
 ### Runtime Polymorphism
 
 Runtime polymorphism occurs through method overriding. Each employee subclass provides its own implementation of methods such as calculatePay() and getRole(). Java selects the appropriate implementation based on the actual object type at runtime.
+
+## Question 4: Abstraction
+
+### Program Output
+
+--- Sending All ---
+[SMS] To: 0241234567 | Msg: "Mid-semester exam timetable is..." | Cost: GHS 0.05
+[SMS] To: 0559876543 | Msg: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA..." | Cost: GHS 0.10
+[Email] To: student@ug.edu.gh | Msg: "Lab submission reminder for DC..." | Cost: GHS 0.00
+[Push] To: tok_device98765 | Msg: "New announcement in Sakai." | Cost: GHS 0.00
+[Email] FAILED: Invalid recipient 'invalid-email'
+Total cost of valid notifications: GHS 0.15
+--- Scheduling All ---
+SMS scheduled for 2026-12-30 08:30 to 0241234567
+SMS scheduled for 2026-12-30 08:30 to 0559876543
+Email scheduled for 2026-12-30 08:30 to student@ug.edu.gh
+
+### Why Notification Is Abstract
+
+Notification is abstract because it provides common features for all notification types but should not be created directly. Each subclass provides its own implementation of the abstract methods.
+
+### Abstract Class vs Interface
+
+An abstract class can contain fields, constructors, concrete methods and abstract methods. An interface defines a contract that classes agree to implement. In this assignment, Notification is an abstract class, while Schedulable is an interface used by notifications that support scheduling.
