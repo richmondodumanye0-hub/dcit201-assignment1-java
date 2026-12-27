@@ -74,3 +74,40 @@ Reg: GR-1234-24 | Capacity: 15 | Route: Circle - Madina | Fare (20 km): GHS 19.0
 Reg: GW-4321-24 | Capacity: 4 | A/C: Yes | Fare (20 km): GHS 42.00
 Reg: GT-8821-24 | Capacity: 45 | Company: STC | Fare (20 km): GHS 45.00
 Reg: GE-9901-24 | Capacity: 30 | Company: VIP Jeoun | Wi-Fi: Yes | Fare (20 km): GHS 75.00
+
+## Question 3: Polymorphism
+
+### Class Hierarchy
+
+Employee
+├── HourlyEmployee
+├── CommissionEmployee
+└── Intern
+
+Payroll
+└── Manages employee payments
+
+PayrollTest
+└── Tests the payroll system
+
+### Program Output
+
+STF-001 | Akosua Mensah | Salaried | Pay: GHS 4500.00
+STF-002 | Kwesi Appiah | Hourly | Pay: GHS 4562.50
+STF-003 | Esi Boateng | Commission | Pay: GHS 3200.00
+STF-004 | Yaw Owusu | Intern | Pay: GHS 1200.00
+Total Payroll: GHS 13462.50
+Bonus (10%) for Kwesi Appiah: GHS 456.25
+Bonus (15%) for Kwesi Appiah: GHS 684.38
+Akosua Mensah is on a fixed amount.
+Kwesi Appiah worked 175.0 hours.
+Esi Boateng made GHS 15000.00 in sales.
+Yaw Owusu is on a fixed amount.
+
+### Compile-Time Polymorphism
+
+Compile-time polymorphism occurs through method overloading. The calculateBonus() method has different parameter lists, allowing the program to choose the correct method based on the arguments supplied.
+
+### Runtime Polymorphism
+
+Runtime polymorphism occurs through method overriding. Each employee subclass provides its own implementation of methods such as calculatePay() and getRole(). Java selects the appropriate implementation based on the actual object type at runtime.
